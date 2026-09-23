@@ -1,0 +1,3 @@
+- what it can do
+- mod integrations?
+- main hotkeys?

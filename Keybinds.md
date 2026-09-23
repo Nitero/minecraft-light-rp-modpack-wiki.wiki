@@ -1,9 +1,11 @@
 ## Default Keybinds
 Here are some of the most important keybinds
+
 Many mods have additional onces in different contexts
+
 You can freely change these
 
-*insert image*
+![test image](https://media.discordapp.net/attachments/1102550993373241364/1114350806334980097/keyboard-layout_5.png?ex=6ab5184f&is=6ab3c6cf&hm=25c5a7cc01573ef9714891f3c999ab698496186353e0af72a4f83f6f270f1463&=&format=webp&quality=lossless)
 
 ## Debug Keybinds
 - **[F3] + [C]** copies coordinates

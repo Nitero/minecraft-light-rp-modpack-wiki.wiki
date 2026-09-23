@@ -1,7 +1,19 @@
 # Navigation
+- **Getting Started**
+  - [[Overview]]
+  - [[Setup]]
 
-- [[Home]]
+- **Mods**
+  - [[Overview|Mod Overview]]
+  - [[Full List|Full Mod List]]
+  - [[Technology]]
+    - [[Create]]
+    - [[Mekanism]]
+    - [[Applied Energistics 2]]
+  - [[Magic]]
+    - [[Ars Nouveau]]
 
-## Getting Started
-- [[Home]]
-    - [[Test]]
+- **Reference**
+  - [[Keybinds]]
+  - [[Settings]]
+  - [[Shaders]]

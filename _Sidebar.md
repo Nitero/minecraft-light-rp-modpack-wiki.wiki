@@ -4,7 +4,7 @@
 - [[Setup]]
 
 **Mods**
-- [[Overview|Mod Overview]]
+- [[Overview|Mods Overview]]
 - [[Full List|Full Mod List]]
 - [[Technology]]
   - [[Create]]

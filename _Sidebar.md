@@ -1,6 +1,6 @@
 # Navigation
 **Getting Started**
-- [[Overview|Mod Pack Overview]]
+- [[Overview|Modpack Overview]]
 - [[Setup]]
 
 **Mods**

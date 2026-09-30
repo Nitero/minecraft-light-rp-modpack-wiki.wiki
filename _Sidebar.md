@@ -8,6 +8,7 @@
 - [[Full List|Full Mod List]]
 - [[Technology]]
   - [[Create]]
+  - [[Classes Mod]]
   - [[Mekanism]]
   - [[Applied Energistics 2]]
 - [[Magic]]

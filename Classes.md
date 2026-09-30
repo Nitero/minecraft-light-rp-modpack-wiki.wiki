@@ -5,7 +5,7 @@ explain skill tree, scrolls, etc
 - Paladin
 - Priest
 - Archer
-- Rogue
+- [[Rogue|Classes#Rogue]]
 - Mages
   - Fire Mage
   - Frost Mage

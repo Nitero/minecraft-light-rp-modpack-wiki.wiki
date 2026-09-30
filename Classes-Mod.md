@@ -1,0 +1,6 @@
+- Archer
+- 3 Mages
+- Paladin
+- Priest
+- Warrior
+- Rogue

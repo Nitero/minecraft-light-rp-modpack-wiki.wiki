@@ -1,6 +1,6 @@
 explain skill tree, scrolls, etc
 
-classes:
+## Classes
 - Warrior
 - Paladin
 - Priest
@@ -11,10 +11,10 @@ classes:
   - Frost Mage
   - Arcange Mage
 
-## Rogue
+#### Rogue
 - 2 weapons
 
-mods:
+## Mods
 - Armory (RPG Series)
 - Archers (RPG Series)
 - Paladins & Priests (RPG Series)

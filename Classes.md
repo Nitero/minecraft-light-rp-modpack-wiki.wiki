@@ -1,4 +1,4 @@
-skill tree etc explained
+explain skill tree, scrolls, etc
 
 classes:
 - Warrior
@@ -10,6 +10,9 @@ classes:
   - Fire Mage
   - Frost Mage
   - Arcange Mage
+
+## Rogue
+- 2 weapons
 
 mods:
 - Armory (RPG Series)

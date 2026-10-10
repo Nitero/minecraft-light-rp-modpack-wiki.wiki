@@ -29,12 +29,13 @@ https://chatgpt.com/share/6ac13db9-5918-83eb-99f3-7b984786e682
 /yawp local minecraft:overworld parkour add flags enderpearl-to enderpearl-from use-items use-elytra no-flight use-portal-players place-blocks break-blocks place-fluids scoop-fluids use-blocks use-entities exec-command set-spawn
 ```
 ## Forgematica
-item: wooden stick
-open mod config -> set hotkeys: `open GUI main menu` & `execute operation`
+- item: wooden stick
+- open mod config -> set hotkeys: `open GUI main menu` & `execute operation`
 
-ctrl + scroll wheel to change mode
-go to area selection mode
-save schematic
-load schematic
-go to paste schematic mode
-use `execute operation`
+copy/paste:
+- ctrl + scroll wheel to change mode
+- go to area selection mode
+- save schematic
+- load schematic
+- go to paste schematic mode
+- use `execute operation`

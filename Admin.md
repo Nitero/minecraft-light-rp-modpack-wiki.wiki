@@ -26,7 +26,7 @@ https://chatgpt.com/share/6ac13db9-5918-83eb-99f3-7b984786e682
 /yawp local minecraft:overworld spawn area expand Cuboid
 ```
 ```
-/yawp local minecraft:overworld parkour add flags enderpearl-to enderpearl-from use-items use-elytra no-flight use-portal-players place-blocks break-blocks place-fluids scoop-fluids use-blocks use-entities spawning-all
+/yawp local minecraft:overworld parkour add flags place-blocks break-blocks place-fluids animal-mounting animal-unmounting use-elytra no-flight use-blocks use-entities use-items no-sign-edit tools-secondary no-pvp item-drop drop-loot-player keep-xp keep-inv no-hunger no-knockback fluid-flow fire-tick explosions-blocks mob-griefing zombie-destruction enderpearl-to enderpearl-from use-portal spawn-portal scoop-fluids spawning-all
 ```
 ## Worldedit
 to fill an area:

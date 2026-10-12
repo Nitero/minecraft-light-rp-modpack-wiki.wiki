@@ -45,3 +45,67 @@ copy/paste:
 - load schematic
 - go to paste schematic mode
 - use `execute operation`
+
+## Creating Quests
+FTB QUEST + CUSTOMNPC DIALOGUE WORKFLOW
+
+1. Build the quest line in FTB Quests
+- Put it in the correct chapter.
+- Use one quest per stage all with the same name but different number: "Quest Name 1", "Quest Name 2", etc.
+- Give each task a short description. Use a Custom task for talking to an NPC.
+- Make every stage depend on the previous stage.
+- Add rewards to the final stage and copy each quest ID.
+
+2. Build the dialogue in CustomNPCs
+- Global -> Dialogues -> create a category for the quest line.
+- Create one dialogue for each NPC-related stage.
+- Edit dialogue:
+- - Availability options -> Select FTB Quest -> paste its ID -> Active.
+- - Dialogue options: Command Block runs a command; Dialogue opens another dialogue; Close ends it.
+
+Dialogue command to complete a talk/custom stage:
+ftbquests change_progress @dp complete <quest_id>
+
+Dialogue command to hand in an FTB item task:
+customnpcsftbquests submit_items @dp <quest_id>
+
+Optional finished dialogue:
+Availability -> Select FTB Quest -> final quest ID -> Completed.
+
+3. Add the dialogue category to the NPC's Dialogue tab.
+
+
+
+
+Example Questline: Help Bob
+
+1.
+Quest: Help Bob 1
+ - Task type: Custom
+ - Task name: Talk to Bob
+ - ID: 101
+
+Dialogue: "Can you bring me 3 Appels"
+ - availability option: FTB quest: (active) 101
+ - dialogue options: No -> close ; Yes -> Command Block: "ftbquests change_progress @dp complete 101"
+
+2.
+Quest: Help Bob 2
+- Task type: Item
+ - Task name: Bring Bob 5 apples
+ - ID: 102
+
+Dialogue: "Do you have my apples?"
+ - availability option: FTB quest: (active) 102
+ - dialogue options: No -> close ; Yes -> Command Block: "customnpcsftbquests submit_items @dp 102"
+
+3.
+Quest: Help Bob 3
+ - Task type: Custom
+ - Task name: Talk to bob again
+ - ID: 103
+ - Reward: 2x Gold Coin
+
+Dialogue: "Thanks for the apples"
+ - availability option: FTB quest: (active) 103
+ - dialogue options: No Problem -> Command Block: "ftbquests change_progress @dp complete 103"

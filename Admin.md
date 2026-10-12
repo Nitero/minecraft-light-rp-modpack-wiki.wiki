@@ -47,9 +47,9 @@ copy/paste:
 - use `execute operation`
 
 ## Creating Quests
-# FTB Quest + CustomNPC Dialogue Workflow
 
-## 1. Build the Quest Line in FTB Quests
+
+### 1. Build the Quest Line in FTB Quests
 
 - Put the quest line in the correct chapter.
 - Use **one quest per stage**, all with the same base name and a different number:
@@ -64,7 +64,7 @@ copy/paste:
 
 ---
 
-## 2. Build the Dialogue in CustomNPCs
+### 2. Build the Dialogue in CustomNPCs
 
 Go to:
 
@@ -72,7 +72,7 @@ Go to:
 
 Create one category for the entire quest line, then create one dialogue for each NPC-related stage.
 
-### Dialogue Availability
+#### Dialogue Availability
 
 Go to:
 
@@ -83,7 +83,7 @@ Then:
 1. Paste the Quest ID.
 2. Set the quest state to **Active**.
 
-### Dialogue Options
+#### Dialogue Options
 
 Available option types:
 
@@ -91,19 +91,19 @@ Available option types:
 - **Dialogue** — opens another dialogue.
 - **Close** — closes the dialogue.
 
-### Complete a Talk / Custom Task
+#### Complete a Talk / Custom Task
 
 ```mcfunction
 ftbquests change_progress @dp complete <quest_id>
 ```
 
-### Submit an FTB Item Task
+#### Submit an FTB Item Task
 
 ```mcfunction
 customnpcsftbquests submit_items @dp <quest_id>
 ```
 
-### Optional: Finished Dialogue
+#### Optional: Finished Dialogue
 
 To show a dialogue after the entire quest line is complete:
 
@@ -111,83 +111,40 @@ To show a dialogue after the entire quest line is complete:
 
 ---
 
-## 3. Assign the Dialogue to the NPC
+### 3. Assign the Dialogue to the NPC
 
 Open the NPC's **Dialogue** tab and add the dialogue category you created.
 
 ---
 
-# Example Quest Line: Help Bob
+### Example Quest Line: Help Bob
+1.
+Quest: Help Bob 1
+ - Task type: Custom
+ - Task name: Talk to Bob
+ - ID: 101
 
-## Stage 1 — Help Bob 1
+Dialogue: "Can you bring me 3 Appels"
+ - availability option: FTB quest: (active) 101
+ - dialogue options: No -> close ; Yes -> Command Block: "ftbquests change_progress @dp complete 101"
 
-**Quest**
-- **Task Type:** Custom
-- **Task Name:** Talk to Bob
-- **Quest ID:** `101`
+2.
+Quest: Help Bob 2
+- Task type: Item
+ - Task name: Bring Bob 5 apples
+ - ID: 102
 
-**Dialogue**
+Dialogue: "Do you have my apples?"
+ - availability option: FTB quest: (active) 102
+ - dialogue options: No -> close ; Yes -> Command Block: "customnpcsftbquests submit_items @dp 102"
 
-> Can you bring me 3 apples?
+3.
+Quest: Help Bob 3
+ - Task type: Custom
+ - Task name: Talk to bob again
+ - ID: 103
+ - Reward: 2x Gold Coin
 
-**Availability**
-- FTB Quest `101`
-- State: **Active**
-
-**Options**
-- **No** → Close
-- **Yes** → Command Block:
-
-```mcfunction
-ftbquests change_progress @dp complete 101
-```
-
----
-
-## Stage 2 — Help Bob 2
-
-**Quest**
-- **Task Type:** Item
-- **Task Name:** Bring Bob 5 apples
-- **Quest ID:** `102`
-
-**Dialogue**
-
-> Do you have my apples?
-
-**Availability**
-- FTB Quest `102`
-- State: **Active**
-
-**Options**
-- **No** → Close
-- **Yes** → Command Block:
-
-```mcfunction
-customnpcsftbquests submit_items @dp 102
-```
-
----
-
-## Stage 3 — Help Bob 3
-
-**Quest**
-- **Task Type:** Custom
-- **Task Name:** Talk to Bob again
-- **Quest ID:** `103`
-- **Reward:** 2× Gold Coin
-
-**Dialogue**
-
-> Thanks for the apples.
-
-**Availability**
-- FTB Quest `103`
-- State: **Active**
-
-**Options**
-- **No Problem** → Command Block:
-
-```mcfunction
-ftbquests change_progress @dp complete 103
-```
+Dialogue: "Thanks for the apples"
+ - availability option: FTB quest: (active) 103
+ - dialogue options: No Problem -> Command Block: "ftbquests change_progress @dp complete 103"

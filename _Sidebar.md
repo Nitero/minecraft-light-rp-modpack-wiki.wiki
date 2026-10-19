@@ -13,6 +13,7 @@
   - [[Applied Energistics 2]]
 - [[Magic]]
   - [[Ars Nouveau]]
+- [[Titles]]
 
 **Reference**
 - [[Keybinds]]

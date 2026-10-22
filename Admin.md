@@ -13,6 +13,11 @@ update mod
 ````
 .\.tools\packwiz-download\packwiz.exe update <project>
 ````
+add another file like a shader settings txt:
+- first move the file into the correct folder, then:
+````
+.\.tools\packwiz-download\packwiz.exe refresh
+````
 
 ## Chunk protection
 https://z0rdak.github.io/yawp-docs/docs/intro

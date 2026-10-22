@@ -4,16 +4,16 @@ setup
 2. make new clean neoforge 21.1.250 instance with about 8 GB ram
 3. in minecraft folder do `C:\repo\location\update-pack-here.cmd`
 
-add mod
+### add mod
 ````
 .\.tools\packwiz-download\packwiz.exe modrinth add <project>
 ````
 
-update mod
+### update mod
 ````
 .\.tools\packwiz-download\packwiz.exe update <project>
 ````
-add another file like a shader settings txt:
+### add another file like a shader settings txt:
 - first move the file into the correct folder, then:
 ````
 .\.tools\packwiz-download\packwiz.exe refresh

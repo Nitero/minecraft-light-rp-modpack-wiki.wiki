@@ -12,6 +12,8 @@ You can freely change these
 - **[F3] + [T]** reloads resource pack (can fix visual bugs)
 - **[F3] + [B]** shows hitboxes
 - **[F3] + [G]** toggles chunk borders
+- **[F3] + [2]** FPS Graph
+- **[F3] + [3]** Network Graph
 ## JEI Keybinds (with open inventory)
  - Search for an item by typing in the bottom bar
  - Search for a tooltip in the format **#Damage**

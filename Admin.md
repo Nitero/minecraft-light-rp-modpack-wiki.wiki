@@ -1,8 +1,13 @@
 ## Packwiz
-setup
+setup:
 1. clone repo https://github.com/John1740/packwiz_modpack at `C:\repo\location\`
 2. make new clean neoforge 21.1.250 instance with about 8 GB ram
 3. in minecraft folder do `C:\repo\location\update-pack-here.cmd`
+
+update:
+````
+update-pack.cmd client adopt
+````
 
 ### add mod
 ````

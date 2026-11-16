@@ -5,7 +5,7 @@ Many mods have additional onces in different contexts
 
 You can freely change these
 
-<img width="1004" height="369" alt="keyboard-layout" src="https://github.com/user-attachments/assets/f95d6539-8f82-40d8-b62e-ef745d5d9eeb" />
+<img width="1004" height="369" alt="keyboard-layout(1)" src="https://github.com/user-attachments/assets/7e8a194b-7eb3-46aa-aa43-5272c762ba20" />
 
 ## Debug Keybinds
 - **[F3] + [C]** copies coordinates

@@ -134,3 +134,8 @@ Quest: Help Bob 3
 Dialogue: "Thanks for the apples"
  - availability option: FTB quest: (active) 103
  - dialogue options: No Problem -> Command Block: `ftbquests change_progress @dp complete 103`
+
+# world text
+```
+/summon minecraft:text_display ~ ~ ~ {text:'{"text":"Welcome!","color":"white","bold":false}',billboard:"center",transformation:{translation:[0.0f,0.0f,0.0f],left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[5.0f,5.0f,5.0f]}}
+```

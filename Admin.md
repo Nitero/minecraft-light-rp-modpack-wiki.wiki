@@ -24,6 +24,11 @@ update-pack.cmd client adopt
 .\.tools\packwiz-download\packwiz.exe refresh
 ````
 
+### downgrade a mod (project id & version id are under develoepr information in modrinth)
+````
+..tools\packwiz-download\packwiz.exe modrinth add --project-id cO2CvXug --version-id O6z8hev6
+````
+
 ## Chunk protection
 https://z0rdak.github.io/yawp-docs/docs/intro
 
